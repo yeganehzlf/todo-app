@@ -6,13 +6,13 @@ function TodoList({
   handleDeleteTodo,
   handleStartEditing,
   handleSaveEdit,
-  editingIndex,
+  editingId,
   editingText,
   setEditingText,
 }) {
   return (
     <ul className="todo-list">
-      {todos.map((item, index) => (
+      {todos.map((item) => (
         <TodoItem
           key={item.id}
           item={item}
@@ -20,7 +20,7 @@ function TodoList({
           handleDeleteTodo={handleDeleteTodo}
           handleStartEditing={handleStartEditing}
           handleSaveEdit={handleSaveEdit}
-          editingIndex={editingIndex}
+          editingId={editingId}
           editingText={editingText}
           setEditingText={setEditingText}
         />
